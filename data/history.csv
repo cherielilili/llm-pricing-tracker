@@ -3357,3 +3357,5 @@ date,model,provider,field,price_usd_per_mtoken,source,source_ref
 2026-12-06,zai/glm-5,zai,cache_read_input_token_cost,0.2,litellm-git,9ab2a1fc
 2026-12-06,zai/glm-5,zai,input_cost_per_token,1.0,litellm-git,9ab2a1fc
 2026-12-06,zai/glm-5,zai,output_cost_per_token,3.2,litellm-git,9ab2a1fc
+2026-12-08,deepseek-chat,deepseek,input_cost_per_token,0.32,openrouter,deepseek/deepseek-chat
+2026-12-08,deepseek-chat,deepseek,output_cost_per_token,0.89,openrouter,deepseek/deepseek-chat
